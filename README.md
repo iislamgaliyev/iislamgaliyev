@@ -5,7 +5,8 @@
 <p>
   🎓 Master’s degree in Computer Science<br>
   💼 Building reliable backend services and modern web applications<br>
-  🏢 Currently working at an IT outsourcing company
+  🏢 Currently working at an IT outsourcing company in Budapest
+  📍 Currenly residing in Hungary, Budapest 🇭🇺
 </p>
 
 ## About myself
